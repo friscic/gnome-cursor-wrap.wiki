@@ -73,6 +73,10 @@ preferences window, and the tested zip go to `test-logs/`.
 | `prefs.test.js` | The preferences window opens without errors. |
 | `x11.test.js` | X11 session with the polling fallback; runs only where GNOME Shell has an X11 session. |
 
+The next release also tests each source edge switch, all three modifiers,
+live modifier selection changes, and dwell with and without a required key.
+These cases run in the Wayland `wrap.test.js` suite.
+
 A run fails if a check fails, the shell times out, or the extension logs an
 error. Header comments in each test file (`// @monitors`, `// @session`) set up
 its shell; the helpers live in `tests/lib/harness.js`.

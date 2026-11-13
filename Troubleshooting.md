@@ -39,7 +39,9 @@ confirm, disable the other extension and test again.
 
 Expected. Overshooting toward that edge now wraps the pointer away. Moving a
 dock to the bottom of the screen avoids this with horizontal wrapping, or turn
-off the direction that clashes. See [Known Limitations](Known-Limitations).
+off the axis that clashes. In the next release you can turn off just that
+source edge, require a modifier, or enable a short delay.
+See [Configuration](Configuration).
 
 ## Collecting logs for a bug report
 

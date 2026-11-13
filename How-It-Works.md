@@ -16,14 +16,15 @@ the wrapping has to run as part of it, which is what this extension does.
    instead.
 2. To avoid doing work many times per frame, it checks the pointer at most
    once per frame.
-3. It reads the live monitor layout and computes the bounding box of all
-   monitors. If the pointer is on the outermost pixel of that box, on an edge
-   that wrapping is enabled for, it is on a wrapping edge.
-4. It moves the pointer to a spot 3 pixels inside the opposite outer edge,
-   onto a monitor that actually covers that edge.
+3. It checks the live monitor layout. Left and right wraps start at the
+   outermost sides of the layout. Top and bottom wraps start where there is
+   no adjacent monitor at the pointer's horizontal position.
+4. In the next release, the individual edge switch and optional modifier
+   determine whether a wrap can start. With the edge delay enabled, a
+   one-shot timer rechecks the pointer and modifier after 200 ms.
+5. It moves the pointer to a spot 3 pixels inside the destination edge.
 
-Only the outer edges of the whole layout wrap. A seam between two adjacent
-monitors is not an outer edge, so moving between monitors is unaffected.
+Seams between adjacent monitors behave normally.
 
 ## Monitors of different sizes
 

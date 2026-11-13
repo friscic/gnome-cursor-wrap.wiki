@@ -14,13 +14,15 @@ side. Examples:
   default).
 
 **Workaround:** move a dock to the bottom of the screen, which does not clash
-with horizontal wrapping, or turn off the direction that gets in the way.
+with horizontal wrapping, or turn off the axis that gets in the way. The
+next release adds individual edge switches, hold-to-wrap, and an edge delay.
+See [Configuration](Configuration).
 
-## Only the outer bounding box wraps
+## Which edges wrap in staggered layouts
 
-Wrapping happens on the outer edges of the rectangle that encloses all
-monitors. In a staggered or L-shaped arrangement, a monitor edge that faces
-empty space but is not on that outer rectangle does not wrap.
+Left and right wrapping starts at the outermost sides of the layout. Top and
+bottom wrapping applies wherever the pointer's column has no adjacent monitor
+on that side.
 
 ## Barriers from other extensions can stop a wrap
 

@@ -16,8 +16,8 @@ download link, see the
 
 - **[Installation](Installation)** — release zip, source, and
   extensions.gnome.org, with log-out notes for Wayland.
-- **[Configuration](Configuration)** — the two settings and how to change them
-  from the GUI or the command line.
+- **[Configuration](Configuration)** — wrapping settings and how to change them
+  from the preferences window or the command line.
 - **[How It Works](How-It-Works)** — what the extension does on each pointer
   move, and why warps take a detour around GNOME's pointer barriers.
 - **[Troubleshooting](Troubleshooting)** — fixes for the common problems and
